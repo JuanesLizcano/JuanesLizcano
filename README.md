@@ -1,5 +1,9 @@
 <div align="center">
   <img src="./cabecera.svg" width="860" alt="Juan Esteban Lizcano — construyo páginas web y software. Bogotá, Colombia." />
+  <br /><br />
+  <a href="https://juaneslizcano-dev.vercel.app"><b>Ver mi portafolio</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://wa.me/573144595434?text=Hola%20Juanes%2C%20vi%20tu%20GitHub%20y%20quiero%20hablar%20de%20un%20proyecto."><b>Escribirme por WhatsApp</b></a>
 </div>
 
 <br />
@@ -45,14 +49,18 @@ navegador.
 
 | | |
 |---|---|
+| **[Mi portafolio](https://juaneslizcano-dev.vercel.app)** | Qué hago, cómo trabajo y cuánto cuesta. La idea es una sola: tu negocio abierto 24 horas. |
 | **[mezo](https://mezopos.com)** | Punto de venta para cafeterías, bares y restaurantes. Mesas, cocina, inventario con recetas, menú QR con autopedido, facturación electrónica y reportes en lenguaje natural. En producción. |
-| **SmartICFES** | Plataforma de preparación para el examen de Estado. |
 | **TemeT** | Estudio desde donde hago los proyectos por encargo. |
 | **CRUX** | PWA de hábitos. Un lado personal, más pequeño y más terco. |
 
 <h3><code>juanes@github ~ $ ./contacto.sh</code></h3>
 
-¿Tienes algo que construir? Escríbeme: **juaneslizcanom@gmail.com**
+¿Tienes algo que construir? Escríbeme:
+
+- **WhatsApp:** [cuéntame qué necesitas](https://wa.me/573144595434?text=Hola%20Juanes%2C%20vi%20tu%20GitHub%20y%20quiero%20hablar%20de%20un%20proyecto.)
+- **Correo:** juaneslizcanom@gmail.com
+- **Portafolio:** [juaneslizcano-dev.vercel.app](https://juaneslizcano-dev.vercel.app)
 
 <br />
 

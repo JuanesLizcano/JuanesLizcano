@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./cabecera.svg" width="860" alt="Juan Esteban Lizcano — construyo páginas web y software. Bogotá, Colombia." />
+  <img src="./cabecera.svg" width="860" alt="Juan Esteban Lizcano: páginas web, apps e IA para negocios. Tu negocio abierto 24 horas. Bogotá, Colombia." />
   <br /><br />
   <a href="https://juaneslizcano-dev.vercel.app"><b>Ver mi portafolio</b></a>
   &nbsp;·&nbsp;
@@ -19,17 +19,39 @@
 
 <h3><code>juanes@github ~ $ cat sobre-mi.txt</code></h3>
 
-Construyo páginas web y software a la medida — desde una landing que tiene que
-convertir hasta un sistema completo que un negocio usa todos los días para
-trabajar.
+Hago que un negocio siga abierto cuando el dueño ya cerró: la página que vende,
+la IA que contesta y el sistema que cobra.
 
 Hago las dos mitades: el diseño y el código. No entrego un Figma para que
 alguien más lo implemente, ni implemento el diseño de alguien más sin
 preguntar por qué. Me interesa la pregunta que hay detrás de cada pantalla:
 *¿esto le sirve a la persona que la va a usar con afán?*
 
-No tengo título. Lo que sé lo aprendí construyendo, leyendo documentación y
-rompiendo cosas en producción — y aprendiendo a no volver a romperlas.
+Estudié electrónica en el SENA. A programar aprendí construyendo, leyendo
+documentación y rompiendo cosas en producción — y aprendiendo a no volver a
+romperlas.
+
+<h3><code>juanes@github ~ $ ls ./que-hago</code></h3>
+
+| | |
+|---|---|
+| **Páginas web** | Landings, sitios y tiendas en línea, con diseño propio y sin plantillas. |
+| **Apps** | Para celular, tableta y computador. |
+| **Agentes de IA** | Contestan por WhatsApp, atienden llamadas y responden con los documentos del negocio. |
+| **Sistemas a la medida** | Pedidos, reservas, inventario y pagos. |
+| **Automatización** | Avisos, reportes y datos que se pasan solos. |
+| **3D y animación** | Escenas en vivo hechas con código, como la de [mi portafolio](https://juaneslizcano-dev.vercel.app). |
+| **Electrónica** | Sensores y prototipos conectados. |
+
+<h3><code>juanes@github ~ $ ls ./trabajos</code></h3>
+
+| | |
+|---|---|
+| **[mezo](https://mezopos.com)** | Punto de venta para cafeterías, bares y restaurantes. Mesas, cocina, inventario con recetas, menú QR con autopedido, facturación electrónica y reportes en lenguaje natural. En producción, cobrando a diario. [Probar el demo](https://mezopos.com/demo), sin registro. |
+| **[Plataforma para colegios](https://juaneslizcano-dev.vercel.app/es/proyectos/colegios)** | Cada colegio con su aula virtual y su propia marca, todos sobre un solo código. En uso todos los días. |
+| **[Mi portafolio](https://juaneslizcano-dev.vercel.app)** | Qué hago, cómo trabajo y cuánto cuesta. El 3D funciona hasta en computadores sin tarjeta gráfica. |
+| **TemeT** | Estudio desde donde hago los proyectos por encargo. |
+| **CRUX** | PWA de hábitos. Un lado personal, más pequeño y más terco. |
 
 <h3><code>juanes@github ~ $ cat como-trabajo.txt</code></h3>
 
@@ -44,15 +66,6 @@ navegador.
 
 **Lo que falla, que falle ruidoso.** Prefiero un error que se vea a un
 "guardado ✓" que mienta. Si algo no se pudo mandar, tiene que decirlo.
-
-<h3><code>juanes@github ~ $ ls ./trabajos</code></h3>
-
-| | |
-|---|---|
-| **[Mi portafolio](https://juaneslizcano-dev.vercel.app)** | Qué hago, cómo trabajo y cuánto cuesta. La idea es una sola: tu negocio abierto 24 horas. |
-| **[mezo](https://mezopos.com)** | Punto de venta para cafeterías, bares y restaurantes. Mesas, cocina, inventario con recetas, menú QR con autopedido, facturación electrónica y reportes en lenguaje natural. En producción. |
-| **TemeT** | Estudio desde donde hago los proyectos por encargo. |
-| **CRUX** | PWA de hábitos. Un lado personal, más pequeño y más terco. |
 
 <h3><code>juanes@github ~ $ ./contacto.sh</code></h3>
 

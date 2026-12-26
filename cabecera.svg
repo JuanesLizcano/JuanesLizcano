@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="210" viewBox="0 0 860 210" role="img" aria-label="Juan Esteban Lizcano — construyo páginas web y software. Bogotá, Colombia">
-  <title>Juan Esteban Lizcano — páginas web y software</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="210" viewBox="0 0 860 210" role="img" aria-label="Juan Esteban Lizcano: páginas web, apps e IA para negocios. Tu negocio abierto 24 horas. Bogotá, Colombia">
+  <title>Juan Esteban Lizcano: páginas web, apps e IA para negocios</title>
 
   <!--
     Animado con SMIL + CSS DENTRO del propio SVG. GitHub sirve el archivo por su
@@ -18,9 +18,9 @@
     </linearGradient>
 
     <radialGradient id="brasa" cx="86%" cy="18%" r="58%">
-      <stop offset="0%"   stop-color="#FFFFFF" stop-opacity="0.20"/>
-      <stop offset="55%"  stop-color="#FFFFFF" stop-opacity="0.05"/>
-      <stop offset="100%" stop-color="#D6D6DE" stop-opacity="0"/>
+      <stop offset="0%"   stop-color="#FF4B0F" stop-opacity="0.42"/>
+      <stop offset="55%"  stop-color="#FF4B0F" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#FF4B0F" stop-opacity="0"/>
     </radialGradient>
 
     <!-- Cortina que descubre el nombre de izquierda a derecha. -->
@@ -61,6 +61,8 @@
        Arranca en 0 y el retardo lo mantiene invisible hasta que el texto
        termino de entrar (2.35s). */
     @keyframes latir { 0%, 44% { opacity: 0.9 } 45%, 100% { opacity: 0 } }
+    @keyframes llegar { from { opacity: 0 } to { opacity: 1 } }
+    .frase  { fill: #FF4B0F; opacity: 0; animation: llegar 0.6s ease-out 2.2s forwards; }
     .cursor { opacity: 0; animation: latir 1.06s steps(1) 2.35s infinite; }
   </style>
 
@@ -90,8 +92,8 @@
     </text>
   </g>
 
-  <!-- Regla dorada que se dibuja -->
-  <rect x="46" y="128" width="0" height="2" rx="1" fill="url(#oro)" opacity="0.75">
+  <!-- Regla que se dibuja, en el naranja del portafolio -->
+  <rect x="46" y="128" width="0" height="2" rx="1" fill="#FF4B0F">
     <animate attributeName="width" from="0" to="150"
              begin="1.35s" dur="0.7s"
              calcMode="spline" keySplines="0.22 1 0.36 1" fill="freeze"/>
@@ -100,11 +102,12 @@
   <!-- Pie -->
   <g clip-path="url(#revelaPie)">
     <text x="46" y="158" class="mono tenue" font-size="13.5" letter-spacing="0.02em">
-      Construyo páginas web y software <tspan class="oro">·</tspan> Bogotá, Colombia
+      Páginas web, apps e IA para negocios <tspan class="oro">·</tspan> Bogotá, Colombia
     </text>
   </g>
 
   <!-- Cursor. Un solo rectangulo: el retardo del CSS lo mantiene invisible
        hasta que el resto termino, y de ahi en adelante late solo. -->
-  <rect x="46" y="176" width="9" height="16" rx="1" fill="#D6D6DE" class="cursor"/>
+  <rect x="46" y="176" width="9" height="16" rx="1" fill="#FF4B0F" class="cursor"/>
+  <text x="64" y="189" class="mono frase" font-size="13.5" font-weight="700" letter-spacing="0.02em">Tu negocio abierto 24 horas.</text>
 </svg>

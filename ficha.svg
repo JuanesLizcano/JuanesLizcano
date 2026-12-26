@@ -20,8 +20,8 @@
       <stop offset="100%" stop-color="#FFFFFF"/>
     </linearGradient>
     <radialGradient id="brasa2" cx="88%" cy="90%" r="62%">
-      <stop offset="0%"   stop-color="#FFFFFF" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="#D6D6DE" stop-opacity="0"/>
+      <stop offset="0%"   stop-color="#FF4B0F" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FF4B0F" stop-opacity="0"/>
     </radialGradient>
   </defs>
 
@@ -58,25 +58,27 @@
 
   <line x1="24" y1="108" x2="428" y2="108" stroke="#1E1E23"/>
 
-  <g class="fila d2"><text x="24" y="132" class="k">Hago</text>      <text x="118" y="132" class="v">Páginas web y software a la medida</text></g>
-  <g class="fila d3"><text x="24" y="153" class="k">Todo</text><text x="118" y="153" class="v">La idea, el diseño, el código, el deploy</text></g>
-  <g class="fila d4">                                                 <text x="118" y="174" class="vt">y el soporte cuando algo se rompe</text></g>
+  <g class="fila d2"><text x="24" y="131" class="k">Hago</text><text x="118" y="131" class="v">Páginas web, tiendas y apps</text></g>
+  <g class="fila d3"><text x="118" y="151" class="v">Agentes de IA y automatización</text></g>
+  <g class="fila d4"><text x="118" y="171" class="v">Sistemas de pedidos, reservas y pagos</text></g>
 
-  <line x1="24" y1="192" x2="428" y2="192" stroke="#1E1E23"/>
+  <line x1="24" y1="187" x2="428" y2="187" stroke="#1E1E23"/>
 
-  <g class="fila d5"><text x="24" y="216" class="k">Frontend</text><text x="118" y="216" class="v">React · Next · Tailwind · Motion</text></g>
-  <g class="fila d6"><text x="24" y="237" class="k">Backend</text> <text x="118" y="237" class="v">Supabase · Postgres · Node · Deno</text></g>
-  <g class="fila d7"><text x="24" y="258" class="k">También</text> <text x="118" y="258" class="v">PWA · offline · pagos · IA</text></g>
-  <g class="fila d8"><text x="24" y="279" class="k">Deploy</text>  <text x="118" y="279" class="v">Vercel · dominios · correo</text></g>
+  <g class="fila d5"><text x="24" y="210" class="k">Frontend</text><text x="118" y="210" class="v">React · Next · Tailwind · Motion</text></g>
+  <g class="fila d6"><text x="24" y="230" class="k">Backend</text><text x="118" y="230" class="v">Supabase · Postgres · Node · Deno</text></g>
+  <g class="fila d7"><text x="24" y="250" class="k">También</text><text x="118" y="250" class="v">3D · PWA · offline · electrónica</text></g>
+  <g class="fila d8"><text x="24" y="270" class="k">Deploy</text><text x="118" y="270" class="v">Vercel · dominios · correo</text></g>
 
-  <line x1="24" y1="297" x2="428" y2="297" stroke="#1E1E23"/>
+  <line x1="24" y1="286" x2="428" y2="286" stroke="#1E1E23"/>
 
   <g class="fila d9">
-    <text x="24" y="321" class="k">Proyecto</text>
-    <text x="118" y="321" class="v"><tspan font-family="Georgia, serif" font-style="italic" font-size="14" fill="#D6D6DE">mezo</tspan> — un POS para</text>
+    <text x="24" y="309" class="k">En uso</text>
+    <text x="118" y="309" class="v"><tspan font-family="Georgia, serif" font-style="italic" font-size="14" fill="#FF4B0F">mezo</tspan>, un POS para restaurantes</text>
   </g>
-  <g class="fila d10"><text x="118" y="339" class="v">cafeterías y restaurantes</text></g>
-  <g class="fila d11"><text x="118" y="357" class="vt">en producción, cobrando a diario</text></g>
+  <g class="fila d10"><text x="118" y="329" class="v">Una plataforma para colegios</text></g>
+  <g class="fila d11"><text x="118" y="349" class="vt">los dos, todos los días</text></g>
 
-  <g class="fila d12"><text x="24" y="384" class="k">Título</text><text x="118" y="384" class="vt">ninguno — aprendido construyendo</text></g>
+  <line x1="24" y1="365" x2="428" y2="365" stroke="#1E1E23"/>
+
+  <g class="fila d12"><text x="24" y="388" class="k">Estudié</text><text x="118" y="388" class="vt">electrónica en el SENA</text></g>
 </svg>
